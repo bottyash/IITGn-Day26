@@ -88,7 +88,3 @@ This compares three strategies:
 - **Target**: `will_churn_next_30d` (1 = Churn, 0 = Active)
 
 ---
-
-## Author
-
-PG Diploma Student — AI-ML & Agentic AI Engineering, IIT Gandhinagar
